@@ -109,8 +109,8 @@ In a cache probing attack, a malicious website attempts to determine whether a s
 * [SRI Error Leak](https://xsinator.com/testing.html#SRI%20Error%20Leak) - Leak content length with SRI error.
 * [Style Reload Error Leak](https://xsinator.com/testing.html#Style%20Reload%20Error%20Leak) - Detect errors with style reload bug.
 * [URL Max Length Leak](https://xsinator.com/testing.html#URL%20Max%20Length%20Leak) - Detect server redirect by abusing URL max length.
-* [WebSocket Leak (FF)](https://xsinator.com/testing.html#WebSocket%20Leak%20(FF)) - Detect the number of websockets on a page by exausting the socket limit.
-* [WebSocket Leak (GC)](https://xsinator.com/testing.html#WebSocket%20Leak%20(GC)) - Detect the number of websockets on a page by exausting the socket limit.
+* [WebSocket Leak (FF)](https://xsinator.com/testing.html#WebSocket%20Leak%20(FF)) - Detect the number of websockets on a page by exhausting the socket limit.
+* [WebSocket Leak (GC)](https://xsinator.com/testing.html#WebSocket%20Leak%20(GC)) - Detect the number of websockets on a page by exhausting the socket limit.
 
 ## Labs
 

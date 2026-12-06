@@ -1,23 +1,25 @@
 name: check-markdown
 on: [push, pull_request]
+permissions:
+  contents: read
 
 jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v6
-      with:
-        fetch-depth: 0
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
 
-    - uses: tj-actions/changed-files@v47
-      id: changed-files
-      with:
-        files: '**/*.md'
-        separator: ","
-        
-    - uses: DavidAnson/markdownlint-cli2-action@v24
-      if: steps.changed-files.outputs.any_changed == 'true'
-      with:
-        globs: ${{ steps.changed-files.outputs.all_changed_files }}
-        separator: ","
-        config: ./.github/.markdownlint.json
+          persist-credentials: false
+      - uses: tj-actions/changed-files@v47
+        id: changed-files
+        with:
+          files: '**/*.md'
+          separator: ","
+      - uses: DavidAnson/markdownlint-cli2-action@v24
+        if: steps.changed-files.outputs.any_changed == 'true'
+        with:
+          globs: ${{ steps.changed-files.outputs.all_changed_files }}
+          separator: ","
+          config: ./.github/.markdownlint.json

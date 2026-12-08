@@ -1,6 +1,6 @@
 # Twitter
 
-> Twitter is very common in the InfoSec area. Many advices and tips on bug hunting or CTF games are posted every day. It is worth following the feeds of some successful security researchers and hackers.
+> Twitter is very common in the InfoSec area. Many advice and tips on bug hunting or CTF games are posted every day. It is worth following the feeds of some successful security researchers and hackers.
 
 ## Accounts
 

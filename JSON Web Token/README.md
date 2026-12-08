@@ -59,38 +59,38 @@ The most basic JWT header is the following JSON.
 
 Other parameters are registered in the RFC.
 
-| Parameter | Definition                           | Description |
-|-----------|--------------------------------------|-------------|
-| alg       | Algorithm                            | Identifies the cryptographic algorithm used to secure the JWS |
-| jku       | JWK Set URL                          | Refers to a resource for a set of JSON-encoded public keys    |
-| jwk       | JSON Web Key                         | The public key used to digitally sign the JWS                 |
-| kid       | Key ID                               | The key used to secure the JWS                                |
-| x5u       | X.509 URL                            | URL for the X.509 public key certificate or certificate chain |
+| Parameter | Definition                           | Description                                                                                     |
+| --------- | ------------------------------------ | ----------------------------------------------------------------------------------------------- |
+| alg       | Algorithm                            | Identifies the cryptographic algorithm used to secure the JWS                                   |
+| jku       | JWK Set URL                          | Refers to a resource for a set of JSON-encoded public keys                                      |
+| jwk       | JSON Web Key                         | The public key used to digitally sign the JWS                                                   |
+| kid       | Key ID                               | The key used to secure the JWS                                                                  |
+| x5u       | X.509 URL                            | URL for the X.509 public key certificate or certificate chain                                   |
 | x5c       | X.509 Certificate Chain              | X.509 public key certificate or certificate chain in PEM-encoded used to digitally sign the JWS |
 | x5t       | X.509 Certificate SHA-1 Thumbprint)  | Base64 url-encoded SHA-1 thumbprint (digest) of the DER encoding of the X.509 certificate       |
 | x5t#S256  | X.509 Certificate SHA-256 Thumbprint | Base64 url-encoded SHA-256 thumbprint (digest) of the DER encoding of the X.509 certificate     |
-| typ       | Type                                 | Media Type. Usually `JWT` |
-| cty       | Content Type                         | This header parameter is not recommended to use |
-| crit      | Critical                             | Extensions and/or JWA are being used |
+| typ       | Type                                 | Media Type. Usually `JWT`                                                                       |
+| cty       | Content Type                         | This header parameter is not recommended to use                                                 |
+| crit      | Critical                             | Extensions and/or JWA are being used                                                            |
 
 Default algorithm is "HS256" (HMAC SHA256 symmetric encryption).
 "RS256" is used for asymmetric purposes (RSA asymmetric encryption and private key signature).
 
-| `alg` Param Value  | Digital Signature or MAC Algorithm | Requirements |
-|-------|------------------------------------------------|---------------|
-| HS256 | HMAC using SHA-256                             | Required      |
-| HS384 | HMAC using SHA-384                             | Optional      |
-| HS512 | HMAC using SHA-512                             | Optional      |
-| RS256 | RSASSA-PKCS1-v1_5 using SHA-256                | Recommended   |
-| RS384 | RSASSA-PKCS1-v1_5 using SHA-384                | Optional      |
-| RS512 | RSASSA-PKCS1-v1_5 using SHA-512                | Optional      |
-| ES256 | ECDSA using P-256 and SHA-256                  | Recommended   |
-| ES384 | ECDSA using P-384 and SHA-384                  | Optional      |
-| ES512 | ECDSA using P-521 and SHA-512                  | Optional      |
-| PS256 | RSASSA-PSS using SHA-256 and MGF1 with SHA-256 | Optional      |
-| PS384 | RSASSA-PSS using SHA-384 and MGF1 with SHA-384 | Optional      |
-| PS512 | RSASSA-PSS using SHA-512 and MGF1 with SHA-512 | Optional      |
-| none | No digital signature or MAC performed          | Required      |
+| `alg` Param Value | Digital Signature or MAC Algorithm             | Requirements |
+| ----------------- | ---------------------------------------------- | ------------ |
+| HS256             | HMAC using SHA-256                             | Required     |
+| HS384             | HMAC using SHA-384                             | Optional     |
+| HS512             | HMAC using SHA-512                             | Optional     |
+| RS256             | RSASSA-PKCS1-v1_5 using SHA-256                | Recommended  |
+| RS384             | RSASSA-PKCS1-v1_5 using SHA-384                | Optional     |
+| RS512             | RSASSA-PKCS1-v1_5 using SHA-512                | Optional     |
+| ES256             | ECDSA using P-256 and SHA-256                  | Recommended  |
+| ES384             | ECDSA using P-384 and SHA-384                  | Optional     |
+| ES512             | ECDSA using P-521 and SHA-512                  | Optional     |
+| PS256             | RSASSA-PSS using SHA-256 and MGF1 with SHA-256 | Optional     |
+| PS384             | RSASSA-PSS using SHA-384 and MGF1 with SHA-384 | Optional     |
+| PS512             | RSASSA-PSS using SHA-512 and MGF1 with SHA-512 | Optional     |
+| none              | No digital signature or MAC performed          | Required     |
 
 Inject headers with [ticarpi/jwt_tool](https://github.com/ticarpi/jwt_tool): `python3 jwt_tool.py JWT_HERE -I -hc header1 -hv testval1 -hc header2 -hv testval2`
 
@@ -464,7 +464,7 @@ It is sometimes exposed publicly via a standard endpoint:
 - `/openid/connect/jwks.json`
 - `/api/keys`
 - `/api/v1/keys`
-- [`/{tenant}/oauth2/v1/certs`](https://docs.theidentityhub.com/doc/Protocol-Endpoints/OpenID-Connect/OpenID-Connect-JWKS-Endpoint.html)
+- [`/{tenant}/oauth2/v1/certs`](https://web.archive.org/web/20240116204119/https://docs.theidentityhub.com/doc/Protocol-Endpoints/OpenID-Connect/OpenID-Connect-JWKS-Endpoint.html)
 
 You should create your own key pair for this attack and host it. It should look like that:
 
@@ -534,7 +534,7 @@ You should create your own key pair for this attack and host it. It should look 
 - [JSON Web Token Validation Bypass in Auth0 Authentication API - Ben Knight - April 16, 2020](https://web.archive.org/web/20230104231143/https://insomniasec.com/blog/auth0-jwt-validation-bypass)
 - [JSON Web Token Vulnerabilities - 0xn3va - March 27, 2022](https://web.archive.org/web/20260305090633/https://0xn3va.gitbook.io/cheat-sheets/web-application/json-web-token-vulnerabilities)
 - [JWT Hacking 101 - TrustFoundry - Tyler Rosonke - December 8, 2017](https://web.archive.org/web/20190405023824/https://trustfoundry.net/jwt-hacking-101/)
-- [Learn how to use JSON Web Tokens (JWT) for Authentication - @dwylhq - May 3, 2022](https://github.com/dwyl/learn-json-web-tokens)
+- [Learn how to use JSON Web Tokens (JWT) for Authentication - dwyl - May 3, 2022](https://github.com/dwyl/learn-json-web-tokens)
 - [Privilege Escalation like a Boss - janijay007 - October 27, 2018](https://web.archive.org/web/20190723093831/https://blog.securitybreached.org/2018/10/27/privilege-escalation-like-a-boss/)
 - [Simple JWT hacking - Hari Prasanth (@b1ack_h00d) - March 7, 2019](https://web.archive.org/web/20200724145838/https://medium.com/@blackhood/simple-jwt-hacking-73870a976750)
 - [WebSec CTF - Authorization Token - JWT Challenge - Kris Hunt - August 7, 2016](https://web.archive.org/web/20211025223311/https://ctf.rip/websec-ctf-authorization-token-jwt-challenge/)

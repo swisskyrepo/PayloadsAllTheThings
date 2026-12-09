@@ -92,6 +92,10 @@ x=1
 
 :warning: To send this request using Burp Repeater, you will first need to go to the Repeater menu and ensure that the "Update Content-Length" option is unchecked.You need to include the trailing sequence `\r\n\r\n` following the final 0.
 
+> **Note on the length field:** the front-end parses the chunked body and forwards it verbatim, while the back-end only consumes `Content-Length` bytes. Declare the exact size of the chunk terminator (`0\r\n\r\n` is 5 bytes) so the smuggled request starts at the beginning of a line for the back-end; an off-by-one length leaves a partial line and the back-end answers `400 Bad Request`.
+>
+> **Detection:** reject requests carrying both `Content-Length` and `Transfer-Encoding`, or normalise to a single framing (RFC 9112 §6.1) before forwarding.
+
 ### TE.TE Vulnerabilities
 
 > The front-end and back-end servers both support the Transfer-Encoding header, but one of the servers can be induced not to process it by obfuscating the header in some way.

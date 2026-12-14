@@ -1,5 +1,7 @@
 name: check-markdown
 on: [push, pull_request]
+permissions:
+  contents: read
 
 jobs:
   lint:
@@ -8,13 +10,14 @@ jobs:
     - uses: actions/checkout@v6
       with:
         fetch-depth: 0
+        persist-credentials: false
 
     - uses: tj-actions/changed-files@24d32ffd492484c1d75e0c0b894501ddb9d30d62 # v47
       id: changed-files
       with:
         files: '**/*.md'
         separator: ","
-        
+
     - uses: DavidAnson/markdownlint-cli2-action@3ce8f712b5d8f31acd8e201be6d97e3d2bb23eb7 # v25.1.0
       if: steps.changed-files.outputs.any_changed == 'true'
       with:

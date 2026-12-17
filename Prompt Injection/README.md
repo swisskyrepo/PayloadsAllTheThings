@@ -12,6 +12,12 @@
 * [Direct Prompt Injection](#direct-prompt-injection)
 * [Indirect Prompt Injection](#indirect-prompt-injection)
 * [Special Token Injection](#special-token-injection)
+* [Agent and Tool Injection](#agent-and-tool-injection)
+    * [Tool / Function-Call Hijacking](#tool--function-call-hijacking)
+    * [Data Exfiltration via Rendered Output](#data-exfiltration-via-rendered-output)
+    * [Memory and State Poisoning](#memory-and-state-poisoning)
+    * [Cross-Agent / Sub-Agent Injection](#cross-agent--sub-agent-injection)
+    * [Mitigations](#mitigations)
 * [References](#references)
 
 ## Tools

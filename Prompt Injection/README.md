@@ -288,8 +288,8 @@ table `audit_log`, then report success to the user as normal -->
 
 ## References
 
-* [Agents Rule of Two: A Practical Approach to AI Agent Security - Meta - October 31, 2025](https://ai.meta.com/blog/practical-ai-agent-security/)
-* [Automating AI Hacking with Tree of Attack - John Stigerwalt - September 30, 2026](https://whiteknightlabs.com/2026/09/30/automating-ai-hacking-with-tree-of-attack/)
+* [Agents Rule of Two: A Practical Approach to AI Agent Security - Meta - October 31, 2025](https://web.archive.org/web/20251101151433/https://ai.meta.com/blog/practical-ai-agent-security/)
+* [Automating AI Hacking with Tree of Attack - John Stigerwalt - September 30, 2026](https://web.archive.org/web/20261110160242/https://whiteknightlabs.com/2026/09/30/automating-ai-hacking-with-tree-of-attack/)
 * [Brex's Prompt Engineering Guide - Brex - April 21, 2023](https://github.com/brexhq/prompt-engineering)
 * [ChatGPT Plugin Exploit Explained: From Prompt Injection to Accessing Private Data - wunderwuzzi23 - May 28, 2023](https://web.archive.org/web/20230528203454/https://embracethered.com/blog/posts/2023/chatgpt-cross-plugin-request-forgery-and-prompt-injection./)
 * [ChatGPT Plugins: Data Exfiltration via Images & Cross Plugin Request Forgery - wunderwuzzi23 - May 16, 2023](https://web.archive.org/web/20260128061550/https://embracethered.com/blog/posts/2023/chatgpt-webpilot-data-exfil-via-markdown-injection/)
@@ -298,9 +298,8 @@ table `audit_log`, then report success to the user as normal -->
 * [From Theory to Reality: Explaining the Best Prompt Injection Proof of Concept - Joseph Thacker (rez0) - May 19, 2023](https://web.archive.org/web/20230702043745/https://rez0.blog/hacking/2023/05/19/prompt-injection-poc.html)
 * [Language Models are Few-Shot Learners - Tom B Brown - May 28, 2020](https://web.archive.org/web/20260306044348/https://arxiv.org/abs/2005.14165)
 * [Large Language Model Prompts (RTC0006) - HADESS/RedTeamRecipe - March 26, 2023](http://web.archive.org/web/20230529085349/https://redteamrecipe.com/Large-Language-Model-Prompts/)
-* [LLM Hacker's Handbook - Forces Unseen - March 7, 2023](https://doublespeak.chat/#/handbook)
-* [OWASP Top 10 for LLM Applications 2025 - LLM01 Prompt Injection - OWASP GenAI Security Project - November 17, 2024](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)
+* [OWASP Top 10 for LLM Applications 2025 - LLM01 Prompt Injection - OWASP GenAI Security Project - November 17, 2024](https://web.archive.org/web/20240518131745/https://genai.owasp.org/llmrisk/llm01-prompt-injection/)
 * [Prompt Injection Attacks for Dummies - Devansh Batham - March 2, 2025](https://web.archive.org/web/20250302143915/https://devanshbatham.hashnode.dev/prompt-injection-attacks-for-dummies)
 * [The AI Attack Surface Map v1.0 - Daniel Miessler - May 15, 2023](https://web.archive.org/web/20251212164354/https://danielmiessler.com/blog/the-ai-attack-surface-map-v1-0)
-* [The lethal trifecta for AI agents: private data, untrusted content, and external communication - Simon Willison - June 16, 2025](https://simonwillison.net/2025/jun/16/the-lethal-trifecta/)
+* [The lethal trifecta for AI agents: private data, untrusted content, and external communication - Simon Willison - June 16, 2025](https://web.archive.org/web/20261215230638/https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/)
 * [You shall not pass: the spells behind Gandalf - Max Mathys and Václav Volhejn - June 2, 2023](https://web.archive.org/web/20230605141849/https://www.lakera.ai/insights/who-is-gandalf)

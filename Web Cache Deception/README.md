@@ -20,16 +20,16 @@
 
 Example of Web Cache Deception:
 
-Imagine an attacker lures a logged-in victim into accessing `http://www.example.com/home.php/non-existent.css`
+Imagine an attacker lures a logged-in victim into accessing `https://www.example.com/home.php/non-existent.css`
 
-1. The victim's browser requests the resource `http://www.example.com/home.php/non-existent.css`
+1. The victim's browser requests the resource `https://www.example.com/home.php/non-existent.css`
 2. The requested resource is searched for in the cache server, but it's not found (resource not in cache).
 3. The request is then forwarded to the main server.
-4. The main server returns the content of `http://www.example.com/home.php`, most probably with HTTP caching headers that instruct not to cache this page.
+4. The main server returns the content of `https://www.example.com/home.php`, most probably with HTTP caching headers that instruct not to cache this page.
 5. The response passes through the cache server.
 6. The cache server identifies that the file has a CSS extension.
 7. Under the cache directory, the cache server creates a directory named home.php and caches the imposter "CSS" file (non-existent.css) inside it.
-8. When the attacker requests `http://www.example.com/home.php/non-existent.css`, the request is sent to the cache server, and the cache server returns the cached file with the victim's sensitive `home.php` data.
+8. When the attacker requests `https://www.example.com/home.php/non-existent.css`, the request is sent to the cache server, and the cache server returns the cached file with the victim's sensitive `home.php` data.
 
 ![WCD Demonstration](Images/wcd.jpg)
 

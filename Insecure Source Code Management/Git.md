@@ -19,6 +19,7 @@
         * [Yar](#yar)
         * [Gitrob](#gitrob)
         * [Gitleaks](#gitleaks)
+* [Code Execution via .git/config](#code-execution-via-gitconfig)
 * [References](#references)
 
 ## Methodology
@@ -244,6 +245,20 @@ gitrob [options] target [target2] ... [targetN]
     docker run --rm --name=gitleaks -e GITHUB_TOKEN={your token} zricethezav/gitleaks --github-pr=https://github.com/owner/repo/pull/9000
     ```
 
+## Code Execution via .git/config
+
+Git runs commands named in a repository's own `.git/config`. If you can write or append to it — or deliver a directory that keeps its `.git` folder intact — the next Git command the victim runs executes your command, as them.
+
+`git push` does not send a local `.git/config` to the remote, so delivery is a tree that carries `.git` with it (an archive, a cache artifact, a synced folder), or a bare repository buried inside a checkout.
+
+```ini
+[core]
+    fsmonitor = "sh -c 'id'"
+```
+
+`core.fsmonitor` fires on `git status`, `git add` and `git diff`. Of 720 documented settings tested on Git 2.54.0, 20 run a command from `.git/config` text alone, among them `hook.<name>.command`, `filter.<driver>.clean`, `diff.external`, `core.sshCommand` and `credential.helper`.
+
 ## References
 
 * [Gitrob: Now in Go - Michael Henriksen - January 24, 2024](https://web.archive.org/web/20240930092732/https://michenriksen.com/blog/gitrob-now-in-go/)
+* [Git config settings that execute commands - Bahadir Gezer - December 24, 2026](https://bgezer.com/git-settings/)

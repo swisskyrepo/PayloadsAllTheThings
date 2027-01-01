@@ -1,6 +1,6 @@
 # HTTP Host Header Attacks
 
-HTTP Host header attacks abuse applications, caches, reverse proxies, and load balancers that trust a user-controlled host value for routing, URL generation, access control, caching, or server-side requests. In modern deployments, the `Host` header often influences far more than simple virtual hosting, which makes host handling bugs a useful entry point for account takeover, cache poisoning, access-control bypass, and routing-based SSRF.
+> HTTP Host header attacks abuse applications, caches, reverse proxies, and load balancers that trust a user-controlled host value for routing, URL generation, access control, caching, or server-side requests. In modern deployments, the `Host` header often influences far more than simple virtual hosting, which makes host handling bugs a useful entry point for account takeover, cache poisoning, access-control bypass, and routing-based SSRF.
 
 ## Summary
 
@@ -25,13 +25,12 @@ HTTP Host header attacks abuse applications, caches, reverse proxies, and load b
 
 ## Tools
 
-- [PortSwigger Burp Suite](https://portswigger.net/burp) - Intercept, replay, compare, and automate Host-header test cases.
-- [PortSwigger Param Miner](https://github.com/PortSwigger/param-miner) - Useful for discovering hidden host override headers.
-- [ffuf](https://github.com/ffuf/ffuf) - Fast vhost brute-forcing with custom `Host` headers.
-- [httpx](https://github.com/projectdiscovery/httpx) - Probe targets and compare responses across host variations.
-- [curl](https://curl.se/) - Quick request crafting for simple header and absolute-URL tests.
-- [Ncat](https://nmap.org/ncat/) - Useful when you need raw control over malformed or ambiguous HTTP requests.
-- [OpenSSL](https://www.openssl.org/) - Helpful for manual TLS connections and low-level request crafting.
+- [portswigger/burp](https://portswigger.net/burp) - Intercept, replay, compare, and automate Host-header test cases.
+- [portswigger/param-miner](https://github.com/PortSwigger/param-miner) - Useful for discovering hidden host override headers.
+- [ffuf/ffuf](https://github.com/ffuf/ffuf) - Fast vhost brute-forcing with custom `Host` headers.
+- [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) - Probe targets and compare responses across host variations.
+- [curl/curl](https://github.com/curl/curl) - Quick request crafting for simple header and absolute-URL tests.
+- [nmap/ncat](https://nmap.org/ncat/) - Useful when you need raw control over malformed or ambiguous HTTP requests.
 
 ## Methodology
 
@@ -406,21 +405,19 @@ Recommended mitigations:
 
 ## Labs
 
-- [HTTP Host header attacks](https://portswigger.net/web-security/host-header)
-- [Basic password reset poisoning](https://portswigger.net/web-security/host-header/exploiting/password-reset-poisoning/lab-host-header-basic-password-reset-poisoning)
-- [Host header authentication bypass](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-authentication-bypass)
-- [Routing-based SSRF](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-routing-based-ssrf)
-- [Host validation bypass via connection state attack](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-host-validation-bypass-via-connection-state-attack)
-- [SSRF via flawed request parsing](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-ssrf-via-flawed-request-parsing)
-- [Web cache poisoning via ambiguous requests](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-web-cache-poisoning-via-ambiguous-requests)
+- [PortSwigger - HTTP Host header attacks](https://portswigger.net/web-security/host-header)
+- [PortSwigger - Basic password reset poisoning](https://portswigger.net/web-security/host-header/exploiting/password-reset-poisoning/lab-host-header-basic-password-reset-poisoning)
+- [PortSwigger - Host header authentication bypass](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-authentication-bypass)
+- [PortSwigger - Routing-based SSRF](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-routing-based-ssrf)
+- [PortSwigger - Host validation bypass via connection state attack](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-host-validation-bypass-via-connection-state-attack)
+- [PortSwigger - SSRF via flawed request parsing](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-ssrf-via-flawed-request-parsing)
+- [PortSwigger - Web cache poisoning via ambiguous requests](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-web-cache-poisoning-via-ambiguous-requests)
 
 ## References
 
-- [PortSwigger Web Security Academy](https://portswigger.net/web-security) - Web Security Academy. Accessed April 10, 2026.
-- [PortSwigger Web Security Academy](https://portswigger.net/web-security/host-header) - HTTP Host header attacks. Accessed April 10, 2026.
-- [PortSwigger Web Security Academy](https://portswigger.net/web-security/host-header/exploiting) - How to identify and exploit HTTP Host header vulnerabilities. Accessed April 10, 2026.
-- [PortSwigger Web Security Academy](https://portswigger.net/web-security/host-header/exploiting/password-reset-poisoning) - Password reset poisoning. Accessed April 10, 2026.
-- [James Kettle](https://portswigger.net/research/cracking-the-lens-targeting-https-hidden-attack-surface) - Cracking the lens: targeting HTTP's hidden attack-surface. July 27, 2017.
-- [James Kettle](https://portswigger.net/research/practical-web-cache-poisoning) - Practical Web Cache Poisoning. August 9, 2018.
-- [PortSwigger/param-miner](https://github.com/PortSwigger/param-miner) - Burp extension for guessing headers, parameters, and hidden input vectors.
-- [ffuf/ffuf](https://github.com/ffuf/ffuf) - Fast web fuzzer for content, parameter, and virtual-host discovery.
+- [Cracking the lens: targeting HTTP's hidden attack-surface - James Kettle - July 27, 2017](https://web.archive.org/web/20190929053502/https://portswigger.net/research/cracking-the-lens-targeting-https-hidden-attack-surface)
+- [How to identify and exploit HTTP Host header vulnerabilities - PortSwigger Web Security Academy - October 27, 2020](https://web.archive.org/web/20201027132725/https://portswigger.net/web-security/host-header/exploiting)
+- [HTTP Host header attacks - PortSwigger Web Security Academy - October 28, 2020](https://web.archive.org/web/20201028023425/https://portswigger.net/web-security/host-header)
+- [Practical Web Cache Poisoning - James Kettle - August 9, 2018](https://web.archive.org/web/20190929053026/https://portswigger.net/research/practical-web-cache-poisoning)
+- [Password reset poisoning - PortSwigger Web Security Academy - October 27, 2020](https://web.archive.org/web/20201027234124/https://portswigger.net/web-security/host-header/exploiting/password-reset-poisoning)
+- [Web Security Academy - PortSwigger Web Security Academy - April 6, 2019](https://web.archive.org/web/20190406115406/https://portswigger.net/web-security)

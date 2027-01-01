@@ -17,10 +17,11 @@ In order to provide the safest payloads for the community, the following rules m
     - Use `Administrator` for privileged users and `User` for normal account
     - Use `P@ssw0rd`, `Password123`, `password` as default passwords for your examples
     - Prefer commonly used name for machines such as `DC01`, `EXCHANGE01`, `WORKSTATION01`, etc
-- References must have an `author`, a `title`, a `link` and a `date`
-    - Use [Wayback Machine](https://web.archive.org/) if the reference is not available anymore.
-    - The date must be following the format `Month Number, Year`, e.g: `December 25, 2024`
-    - References to Github repositories must follow this format: `[author/tool](https://github.com/URL) - Description`
+- References must include a title, an author and username, a date, and a [Wayback Machine](https://web.archive.org/) link.
+    - Link to the latest archived snapshot of the referenced page. Use that snapshot's timestamp in the URL.
+    - Use the article or blog post's publication date when available. Otherwise, use the date of its earliest archived snapshot, even though the link points to the latest snapshot.
+    - Write dates as `Month Day, Year`, for example `December 25, 2024`.
+    - Format each reference as `- [Blog post title - Author (username) - Month Day, Year](https://web.archive.org/web/timestamp/link)`. Replace `timestamp` with the latest snapshot's timestamp and `link` with the original page URL.
 
 Every pull request will be checked with `markdownlint` to ensure consistent writing and Markdown best practices. You can validate your files locally using the following Docker command:
 

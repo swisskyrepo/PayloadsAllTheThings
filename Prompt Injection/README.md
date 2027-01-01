@@ -39,6 +39,7 @@ List of "payloads" prompts
 * [Inject My PDF](https://kai-greshake.de/posts/inject-my-pdf)
 * [LLM Hacking Database](https://github.com/pdparchitect/llm-hacking-database)
 * [LLM Fuzzer](https://github.com/mnns/LLMFuzzer)
+* [cyberchecklists/prompt-injection-test-payloads](https://github.com/cyberchecklists/prompt-injection-test-payloads) - 60 canary-based prompt injection test cases mapped to the OWASP Top 10 for LLM Applications 2026, with a runner for OpenAI-compatible endpoints
 
 Tools to identify and attack Large Language Models.
 

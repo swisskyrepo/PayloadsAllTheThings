@@ -5,14 +5,14 @@
 **Wiley**:
 
 - [Advanced Penetration Testing: Hacking the World's Most Secure Networks by Wil Allsopp (2017)](https://www.goodreads.com/book/show/32027337-advanced-penetration-testing)
-- [Android Hacker's Handbook by Joshua J. Drake et al. (2014)](http://www.wiley.com/WileyCDA/WileyTitle/productCd-111860864X.html)
-- [iOS Hacker's Handbook by Charlie Miller et al. (2012)](http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118204123.html)
-- [The Browser Hacker's Handbook by Wade Alcorn et al. (2014)](http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118662091.html)
-- [The Database Hacker's Handbook, David Litchfield et al. (2005)](http://www.wiley.com/WileyCDA/WileyTitle/productCd-0764578014.html)
-- [The Mac Hacker's Handbook by Charlie Miller & Dino Dai Zovi (2009)](http://www.wiley.com/WileyCDA/WileyTitle/productCd-0470395362.html)
-- [The Mobile Application Hacker's Handbook by Dominic Chell et al. (2015)](http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118958500.html)
-- [The Shellcoders Handbook by Chris Anley et al. (2007)](http://www.wiley.com/WileyCDA/WileyTitle/productCd-047008023X.html)
-- [The Web Application Hackers Handbook by D. Stuttard, M. Pinto (2011)](http://www.wiley.com/WileyCDA/WileyTitle/productCd-1118026470.html)
+- [Android Hacker's Handbook by Joshua J. Drake et al. (2014)](https://www.wiley.com/en-us/android-hacker%27s-handbook-p-9781118608647)
+- [iOS Hacker's Handbook by Charlie Miller et al. (2012)](https://www.wiley.com/en-us/ios-hacker%27s-handbook-p-9781118204122)
+- [The Browser Hacker's Handbook by Wade Alcorn et al. (2014)](https://www.wiley.com/en-us/the-browser-hacker%27s-handbook-p-9781118662090)
+- [The Database Hacker's Handbook, David Litchfield et al. (2005)](https://www.wiley.com/en-us/the-database-hacker%27s-handbook-defending-database-servers-p-9780764578014)
+- [The Mac Hacker's Handbook by Charlie Miller & Dino Dai Zovi (2009)](https://www.wiley.com/en-us/the-mac-hacker%27s-handbook-p-9780470395363)
+- [The Mobile Application Hacker's Handbook by Dominic Chell et al. (2015)](https://www.wiley.com/en-us/the-mobile-application-hacker%27s-handbook-p-9781118958506)
+- [The Shellcoders Handbook by Chris Anley et al. (2007)](https://www.wiley.com/en-us/the-shellcoder%27s-handbook-discovering-and-exploiting-security-holes-2nd-edition-p-9780470080238)
+- [The Web Application Hackers Handbook by D. Stuttard, M. Pinto (2011)](https://www.wiley.com/en-us/the-web-application-hacker%27s-handbook-finding-and-exploiting-security-flaws-2nd-edition-p-9781118026472)
 
 **Leanpub**:
 

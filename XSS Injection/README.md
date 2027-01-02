@@ -167,6 +167,7 @@ Most tools are also suitable for blind XSS attacks:
 - [Dalfox](https://github.com/hahwul/dalfox): Extensive functionality and extremely fast thanks to the implementation in Go
 - [XSpear](https://github.com/hahwul/XSpear): Similar to Dalfox but based on Ruby
 - [domdig](https://github.com/fcavallarin/domdig): Headless Chrome XSS Tester
+- [es-chromium](https://eyalsec.com/tools/es-chromium): Online DOM XSS scan, shows where URL, referrer and message data reaches HTML or script
 
 ## XSS in HTML/Applications
 
